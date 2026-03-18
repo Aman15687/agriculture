@@ -96,8 +96,6 @@ http://localhost:8501
 
 ## 📸 Screenshots
 
-## 📸 Screenshots
-
 ###  Dashboard
 <p align="center">
   <img src="img/dashboard.png" width="700"/>
@@ -171,5 +169,5 @@ Agar project pasand aaye to ⭐ star jarur dena!
 ---
 
 <p align="center">
-  Made with ❤️ by StreameLit
+  Made with ❤️ by Streamlit
 </p>
