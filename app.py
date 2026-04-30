@@ -28,12 +28,12 @@ def load_css():
     .main {
         background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     }
-    # .stApp {
-    #     background-image: url("");
-    #     background-size: cover;
-    #     background-position: center;
-    #     background-attachment: fixed;
-    # }
+    .stApp {
+        background-image: url("https://images.all-free-download.com/images/graphiclarge/barn_building_cloud_dark_farm_field_grass_night_597751.jpg");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+    }
                 
 #     .stApp {
 #     background-image: url("background.jpg");
@@ -539,11 +539,11 @@ def main():
                 """, unsafe_allow_html=True)
             
             st.markdown("</div>", unsafe_allow_html=True)
-st.markdown("""
-<div class="footer">
-🌾 Smart Agriculture System | Developed with ❤️ using Streamlit By Codexshami | © 2026
-</div>
-""", unsafe_allow_html=True)
+# st.markdown("""
+# <div class="footer">
+#  🌾 Smart Agriculture System | Developed with ❤️ using Streamlit By AAF | © 2026
+# </div>
+# """, unsafe_allow_html=True)
 # ---------------- RUN APP ----------------
 if __name__ == "__main__":
     main()
